@@ -16,28 +16,33 @@
 </div></nav>
 <main class="prose">
   <h1>Privacy Policy</h1>
-  <p class="muted">Last updated: 25 October 2026</p>
+  <p class="muted">Last updated: 20 November 2026</p>
 
   <p><strong>In short: OneThing doesn't collect any data.</strong> The developer has no server and can't see your tasks or anything else you store in the app. There's no account, no ads, no analytics, no tracking and no third-party SDKs.</p>
 
   <h2>Where your data is stored</h2>
   <p>Everything you add (tasks, notes, steps, reminders, repeat settings, completed tasks and, if you keep it, focus history) is stored on your device. Preferences and a running focus session stay on the device they were set on.</p>
-  <p>If you're signed in to iCloud and keep “Sync with iCloud” turned on in the app, your tasks also sync between your devices through your own <strong>private iCloud database</strong> (Apple CloudKit). That data is in your iCloud account and is handled by Apple under Apple's <a href="https://www.apple.com/legal/privacy/">privacy policy</a>; the developer has no access to it. Without an iCloud account, or with sync turned off, your data stays only on your device (and in your device backups).</p>
+  <p>On Apple devices, if you're signed in to iCloud and keep “Sync with iCloud” turned on in the app, your tasks also sync between your devices through your own <strong>private iCloud database</strong> (Apple CloudKit). That data is in your iCloud account and is handled by Apple under Apple's <a href="https://www.apple.com/legal/privacy/">privacy policy</a>; the developer has no access to it. Without an iCloud account, or with sync turned off, your data stays only on your device (and in your device backups).</p>
+  <p>On Android, OneThing stores your tasks, routines, history and preferences on your device. If Android backup is enabled, the operating system can include the app database and preferences in your Google account backup. Android can also transfer these files directly to a new Android device during setup. The developer cannot access either copy.</p>
   <p>Focus history contains only when and how long you focused, never task text, and you can turn it off in Settings › Privacy.</p>
 
   <h2>Widgets, Live Activities and Siri</h2>
   <p>To show your current task in widgets, OneThing writes a small summary to a private storage area on your device that only OneThing and its widgets can read. The focus Live Activity is created on your device; no push service is used. Siri and Shortcuts requests are handled by OneThing on your device. When “Hide task names” or the app lock is on, task text is kept out of all of these.</p>
 
+  <p>On Android, the home screen widget and focus notifications use data from your device. You can hide task names in notifications from the app’s privacy settings.</p>
+
   <h2>How tasks are processed</h2>
   <p>Choosing your one thing and “Make it smaller” use simple rules and built-in ideas on your device. No task is sent to the developer or to any AI provider.</p>
 
   <h2>Network requests</h2>
-  <p>OneThing itself makes no network requests. The only network traffic comes from Apple's iCloud sync, if you use it, and from “Delete OneThing data from iCloud”, if you choose it.</p>
+  <p>OneThing itself makes no network requests. Apple handles optional iCloud sync and deletion of iCloud data. Android handles system backup and restore according to your device settings.</p>
 
   <h2>Permissions</h2>
   <ul>
     <li><strong>Notifications</strong>: for reminders and the end of a focus timer, scheduled on your device. Asked when you first set a reminder or start a timed session.</li>
-    <li><strong>Face ID or Touch ID</strong>: only if you turn on the app lock.</li>
+    <li><strong>Calendar access</strong>: when you connect calendars, OneThing reads events on the device to show your schedule and remind you before meetings. It never modifies your calendars or uploads events.</li>
+    <li><strong>Alarms and reminders on Android</strong>: precise scheduling is optional. Reminders may arrive later without it.</li>
+    <li><strong>App lock</strong>: on Apple devices, this can use Face ID or Touch ID. On Android, it can use device biometrics or your screen lock. OneThing does not access biometric data.</li>
     <li><strong>Live Activities</strong>: iOS asks the first time a focus session appears on your Lock Screen.</li>
   </ul>
   <p>All permissions are optional. The app works without them.</p>
@@ -45,7 +50,8 @@
   <h2>Your control</h2>
   <ul>
     <li><strong>Export</strong>: Settings › Your data › Export as JSON or CSV. The file is created on your device and goes only where you send it.</li>
-    <li><strong>Delete</strong>: Settings › Your data › Delete all data removes everything from your device and, when sync is on, from your iCloud and your other devices. With sync off, “Delete OneThing data from iCloud” removes the iCloud copy and keeps the tasks on your device.</li>
+    <li><strong>Delete on Android</strong>: use Settings › Your data › Delete all data on this phone. Manage any system backup in your Android or Google account settings. Copies you exported are managed wherever you saved them.</li>
+    <li><strong>Delete on Apple devices</strong>: Settings › Your data › Delete all data removes everything from your device and, when sync is on, from your iCloud and your other devices. With sync off, “Delete OneThing data from iCloud” removes the iCloud copy and keeps the tasks on your device.</li>
     <li><strong>Turn off sync</strong>: Settings › iCloud › Sync with iCloud. Nothing on your device is deleted.</li>
     <li>Deleting the app removes its data from that device. You can also manage OneThing's iCloud data in Settings › your name › iCloud.</li>
   </ul>

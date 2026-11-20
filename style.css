@@ -58,3 +58,24 @@ details p { color: var(--muted); margin: 12px 0 0; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
 footer .inner { max-width: 980px; margin: 0 auto; padding: 24px 16px; display: flex; gap: 20px; flex-wrap: wrap; }
 footer a { color: var(--muted); }
+#android { scroll-margin-top: 72px; }
+.android {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(180px, 252px);
+  align-items: center;
+  gap: clamp(24px, 6vw, 72px);
+  padding: clamp(24px, 5vw, 56px);
+  background: var(--card);
+  border-radius: 22px;
+}
+.android h2 { margin-top: 0; }
+.android p { max-width: 46ch; }
+.android img { display: block; width: 100%; height: auto; border-radius: 18px; }
+.android-status { color: var(--muted); font-size: 15px; }
+@media (max-width: 600px) {
+  .android { grid-template-columns: 1fr; }
+  .android img { max-width: 220px; justify-self: center; }
+}
+@media (max-width: 380px) {
+  nav .inner { gap: 12px; }
+}
